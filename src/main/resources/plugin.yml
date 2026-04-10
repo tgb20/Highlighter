@@ -1,0 +1,4 @@
+name: Highlighter
+version: '1.0'
+main: gg.tgb.highlighter.Highlighter
+api-version: '1.21'
